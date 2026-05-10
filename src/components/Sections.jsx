@@ -17,8 +17,8 @@ export function WelcomeSection() {
       <div className="container">
         <h3>Welcome to Italian Cuisine</h3>
         <p>
-          Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas gravida sollicitudin turpis id posuere.
-          Fusce nec rhoncus nibh. Fusce arcu libero, euismod eget commodo at, venenatis a nisi. Sed faucibus metus sed leo vulputate blandit.
+          Italian Cuisine brings together handmade pasta, wood-fired classics, and warm neighborhood hospitality in one elegant dining experience.
+          From slow-simmered sauces to seasonal ingredients sourced with care, every plate is prepared to feel timeless, generous, and genuinely memorable.
         </p>
         <Link to="/order">Book Now</Link>
       </div>
@@ -44,11 +44,12 @@ export function AboutSection() {
                 <li><a href="/" onClick={(event) => event.preventDefault()} className="fa fa-google-plus" /></li>
               </ul>
               <p>
-                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam convallis quam sed tincidunt accumsan.
-                Aliquam at tincidunt tortor, ac porta turpis. Curabitur lacinia venenatis semper.
+                Built around the spirit of a modern Italian trattoria, our restaurant blends classic recipes with polished presentation.
+                Guests come for the rich flavors and stay for the relaxed atmosphere, attentive service, and signature dishes crafted with precision.
               </p>
               <p>
-                Aliquam ut nibh ut lacus posuere facilisis. Vestibulum ullamcorper arcu et bibendum ultrices. Suspendisse rutrum turpis vitae.
+                Whether you are planning a family dinner, a date night, or a private celebration, Italian Cuisine is designed to feel inviting,
+                refined, and consistently worth returning to.
               </p>
               <Link className="btn" to="/about">Learn More</Link>
             </div>
@@ -85,7 +86,7 @@ export function TeamSection() {
   return (
     <section id="team">
       <div className="container">
-        <SectionHeader title="Meet Our Chef" />
+        <SectionHeader title="Meet Our Culinary Team" />
         <div className="row">
           {teamMembers.map((member) => (
             <div key={member.name} className="col-sm-6 col-md-3">
@@ -148,9 +149,9 @@ export function ContactSection() {
             <div className="contact-col-1">
               <div className="contact-hours">
                 <h4>Opening Hours</h4>
-                <p>Monday-Friday: 7am to 12am</p>
-                <p>Saturday: 5pm to 12am</p>
-                <p>Sunday: 9am to 12am</p>
+                <p>Monday-Thursday: 12pm to 10pm</p>
+                <p>Friday-Saturday: 12pm to 11pm</p>
+                <p>Sunday: 1pm to 9pm</p>
               </div>
             </div>
           </div>
@@ -158,9 +159,9 @@ export function ContactSection() {
             <div className="contact-col-2">
               <div className="contact-info">
                 <h4>Contact Info</h4>
-                <p>4137 State Street, CA, USA</p>
-                <p><a href="tel:+1-234-567-8900">+1-234-567-8900</a></p>
-                <p><a href="mailto:info@example.com">info@example.com</a></p>
+                <p>220 Valencia Street, San Francisco, CA</p>
+                <p><a href="tel:+1-415-555-0148">+1 (415) 555-0148</a></p>
+                <p><a href="mailto:hello@italiancuisine.com">hello@italiancuisine.com</a></p>
               </div>
             </div>
           </div>
@@ -208,14 +209,14 @@ export function SubscriberSection() {
   return (
     <section id="subscriber">
       <div className="container">
-        <SectionHeader title="Get Latest Food Info" />
+        <SectionHeader title="Get Latest Offers & Events" />
         <div className="row">
           <div className="col-12">
             <form className="form-inline" onSubmit={(event) => event.preventDefault()}>
               <div className="form-group">
-                <input type="email" className="form-control" placeholder="Enter Your Email" />
+                <input type="email" className="form-control" placeholder="Enter your email" />
               </div>
-              <button type="submit" className="btn">Submit</button>
+              <button type="submit" className="btn">Subscribe</button>
             </form>
           </div>
         </div>
@@ -228,7 +229,7 @@ export function LoginSection() {
   return (
     <section id="login">
       <div className="container">
-        <SectionHeader title="Registration / Login" />
+        <SectionHeader title="Member Access" />
         <div className="row">
           <div className="col-md-6">
             <div className="login-col-1">
@@ -236,21 +237,21 @@ export function LoginSection() {
                 <form onSubmit={(event) => event.preventDefault()}>
                   <div className="form-row">
                     <div className="form-group col-md-6">
-                      <input type="text" className="form-control" placeholder="Your Name" required />
+                      <input type="text" className="form-control" placeholder="Full Name" required />
                     </div>
                     <div className="form-group col-md-6">
-                      <input type="email" className="form-control" placeholder="Your Email" required />
+                      <input type="email" className="form-control" placeholder="Email Address" required />
                     </div>
                   </div>
                   <div className="form-row">
                     <div className="form-group col-md-6">
-                      <input type="password" className="form-control" placeholder="Your Password" required />
+                      <input type="password" className="form-control" placeholder="Create Password" required />
                     </div>
                     <div className="form-group col-md-6">
-                      <input type="password" className="form-control" placeholder="Repeat Your Password" required />
+                      <input type="password" className="form-control" placeholder="Confirm Password" required />
                     </div>
                   </div>
-                  <div><button type="submit">Send Message</button></div>
+                  <div><button type="submit">Create Account</button></div>
                 </form>
               </div>
             </div>
@@ -260,12 +261,12 @@ export function LoginSection() {
               <div className="login-form">
                 <form onSubmit={(event) => event.preventDefault()}>
                   <div className="form-group">
-                    <input type="email" className="form-control" placeholder="Your Email" required />
+                    <input type="email" className="form-control" placeholder="Email Address" required />
                   </div>
                   <div className="form-group">
-                    <input type="password" className="form-control" placeholder="Your Password" required />
+                    <input type="password" className="form-control" placeholder="Password" required />
                   </div>
-                  <div><button type="submit">Send Message</button></div>
+                  <div><button type="submit">Sign In</button></div>
                 </form>
               </div>
             </div>
@@ -290,7 +291,7 @@ export function MenuAndCartSection() {
   return (
     <section id="cart">
       <div className="container">
-        <SectionHeader title="Cart" />
+        <SectionHeader title="Your Order" />
         <div className="row">
           <div className="col-md-12">
             <div className="table-responsive-sm">
@@ -328,7 +329,7 @@ export function MenuAndCartSection() {
               </table>
             </div>
             <div className="button">
-              <button type="button">Checkout</button>
+              <button type="button">Continue to Checkout</button>
             </div>
           </div>
         </div>
@@ -341,32 +342,32 @@ export function CheckoutSection() {
   return (
     <section id="checkout">
       <div className="container">
-        <SectionHeader title="Checkout" />
+        <SectionHeader title="Secure Checkout" />
         <div className="row">
           <div className="col-md-12">
             <form className="form" onSubmit={(event) => event.preventDefault()}>
               <div className="form-row">
                 <div className="form-group col-md-6">
-                  <input type="text" className="form-control" placeholder="Name" />
+                  <input type="text" className="form-control" placeholder="Full Name" />
                 </div>
                 <div className="form-group col-md-6">
-                  <input type="email" className="form-control" placeholder="Email" />
+                  <input type="email" className="form-control" placeholder="Email Address" />
                 </div>
               </div>
               <div className="form-row">
                 <div className="form-group col-md-6">
-                  <input type="text" className="form-control" placeholder="Address" />
+                  <input type="text" className="form-control" placeholder="Street Address" />
                 </div>
                 <div className="form-group col-md-6">
                   <input type="text" className="form-control" placeholder="City" />
                 </div>
               </div>
             <div className="cards">
-              <p>Accepted Cards:</p>
+              <p>Accepted Payment Methods:</p>
               <img src={images.creditCards} alt="Accepted credit cards" />
             </div>
             <div className="button">
-              <button type="submit">Place Order</button>
+              <button type="submit">Confirm Order</button>
             </div>
             </form>
           </div>

@@ -1,52 +1,52 @@
 import { images } from './assets';
 
 export const menuItems = [
-  { title: 'Lorem ipsum', price: '$20', image: images.menu1 },
-  { title: 'Curabitur Commodo', price: '$15', image: images.menu2 },
-  { title: 'Proin Tortor', price: '$12', image: images.menu3 },
-  { title: 'Aliquam Erat', price: '$18', image: images.menu4 },
-  { title: 'Curabitur Arcu Massa', price: '$25', image: images.menu5 },
-  { title: 'Vestibulum Fringilla', price: '$10', image: images.menu6 },
-  { title: 'Ullamcorper Facilisis', price: '$18', image: images.menu7 },
-  { title: 'Integer Ullamcorper', price: '$14', image: images.menu8 },
-  { title: 'Vestibulum Posuere', price: '$22', image: images.menu9, responsiveClass: 'd-sm-none d-md-block d-lg-none' },
+  { title: 'Truffle Mushroom Pasta', price: '$20', image: images.menu1 },
+  { title: 'Margherita Classica', price: '$15', image: images.menu2 },
+  { title: 'Roasted Garlic Ravioli', price: '$12', image: images.menu3 },
+  { title: 'Tuscan Herb Chicken', price: '$18', image: images.menu4 },
+  { title: 'Seafood Linguine', price: '$25', image: images.menu5 },
+  { title: 'Tomato Basil Bruschetta', price: '$10', image: images.menu6 },
+  { title: 'Creamy Risotto Milanese', price: '$18', image: images.menu7 },
+  { title: 'Tiramisu Slice', price: '$14', image: images.menu8 },
+  { title: 'Four Cheese Gnocchi', price: '$22', image: images.menu9, responsiveClass: 'd-sm-none d-md-block d-lg-none' },
 ];
 
 export const teamMembers = [
-  { name: 'Don Dennis', image: images.team1 },
-  { name: 'Mary Tejeda', image: images.team2 },
-  { name: 'Scott Williams', image: images.team3 },
-  { name: 'Mary Hall', image: images.team4 },
+  { name: 'Chef Luca Moretti', image: images.team1 },
+  { name: 'Gianna Bellini', image: images.team2 },
+  { name: 'Marco De Santis', image: images.team3 },
+  { name: 'Elena Romano', image: images.team4 },
 ];
 
 export const testimonials = [
   {
-    name: 'Jamie Boyd',
-    role: 'VIP Client',
+    name: 'Sofia Bennett',
+    role: 'Private Dining Guest',
     image: images.testimonial1,
     quote:
-      'Commodo sed hendrerit id, posuere tempus odio. Phasellus vel leo aliquam, interdum massa quis, aliquam sapien. Aliquam erat volutpat. Etiam nec feugiat libero. Phasellus in ipsum nunc.',
+      'Italian Cuisine feels polished without being formal. The service was thoughtful, the room was beautiful, and every course arrived with the kind of detail you expect from a standout restaurant.',
   },
   {
-    name: 'Albert Cerrato',
-    role: 'Regular Client',
+    name: 'Marcus Lee',
+    role: 'Weekend Regular',
     image: images.testimonial2,
     quote:
-      'Proin ut dui dictum ligula condimentum cursus. Ut orci arcu, commodo sed hendrerit id, posuere tempus odio. Phasellus vel leo aliquam, interdum massa quis, aliquam sapien. Aliquam erat volutpat',
+      'The pasta is consistently excellent and the atmosphere always feels welcoming. It is the kind of place you recommend once and then keep coming back to with friends and family.',
   },
   {
-    name: 'Theresa Wood',
-    role: 'VIP Client',
+    name: 'Camila Torres',
+    role: 'Event Host',
     image: images.testimonial3,
     quote:
-      'Dictum ligula condimentum cursus commodo sed hendrerit id, posuere tempus odio. Phasellus vel leo aliquam, interdum massa quis, aliquam sapien. Aliquam erat volutpat. Etiam nec ultricies semper risus.',
+      'We hosted a celebration dinner here and the entire experience felt seamless. The food was vibrant, the staff stayed ahead of every detail, and the evening left a lasting impression on our guests.',
   },
 ];
 
 export const cartItems = [
-  { menu: 'Lorem ipsum', price: 10, quantity: 1 },
-  { menu: 'Proin Tortor', price: 15, quantity: 2 },
-  { menu: 'Aliquam Erat', price: 20, quantity: 3 },
+  { menu: 'Truffle Mushroom Pasta', price: 20, quantity: 1 },
+  { menu: 'Roasted Garlic Ravioli', price: 12, quantity: 2 },
+  { menu: 'Tuscan Herb Chicken', price: 18, quantity: 1 },
 ];
 
 export const navItems = [
